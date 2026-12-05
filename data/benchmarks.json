@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-05T15:01:46.107051+00:00",
+ "opdateret": "2026-12-05T23:43:38.998726+00:00",
  "kilde": "Artificial Analysis",
  "modeller": [
   {
@@ -14,7 +14,7 @@
    "navn": "Gemini 4 Carbon (Medium)",
    "udbyder": "Google",
    "indeks": 58,
-   "hastighed": 69,
+   "hastighed": 74,
    "pris_ind": 4,
    "pris_ud": 20
   },
@@ -22,7 +22,7 @@
    "navn": "GPT-6 Astra (Max)",
    "udbyder": "OpenAI",
    "indeks": 57,
-   "hastighed": 52,
+   "hastighed": 56,
    "pris_ind": 10,
    "pris_ud": 50
   },
@@ -30,7 +30,7 @@
    "navn": "Claude Fable 5.2 (Medium, Default Fallback)",
    "udbyder": "Anthropic",
    "indeks": 56,
-   "hastighed": 77,
+   "hastighed": 78,
    "pris_ind": 8,
    "pris_ud": 40
   },
@@ -38,7 +38,7 @@
    "navn": "GPT-6.2 Sol (Xhigh)",
    "udbyder": "OpenAI",
    "indeks": 56,
-   "hastighed": 64,
+   "hastighed": 73,
    "pris_ind": 2,
    "pris_ud": 10
   },
@@ -46,7 +46,7 @@
    "navn": "GPT-6 Astra (Xhigh)",
    "udbyder": "OpenAI",
    "indeks": 55,
-   "hastighed": 54,
+   "hastighed": 62,
    "pris_ind": 10,
    "pris_ud": 50
   },
@@ -62,7 +62,7 @@
    "navn": "GPT-6.1 Sol (Xhigh)",
    "udbyder": "OpenAI",
    "indeks": 52,
-   "hastighed": 58,
+   "hastighed": 65,
    "pris_ind": 2,
    "pris_ud": 10
   },
@@ -70,7 +70,7 @@
    "navn": "GPT-6.1 Sol (High)",
    "udbyder": "OpenAI",
    "indeks": 50,
-   "hastighed": 53,
+   "hastighed": 61,
    "pris_ind": 2,
    "pris_ud": 10
   },
@@ -78,7 +78,7 @@
    "navn": "Claude Fable 5.1 (Max, Default Fallback)",
    "udbyder": "Anthropic",
    "indeks": 49,
-   "hastighed": 65,
+   "hastighed": 69,
    "pris_ind": 10,
    "pris_ud": 50
   },
@@ -102,7 +102,7 @@
    "navn": "Claude Fable 5.1 (Medium, Default Fallback)",
    "udbyder": "Anthropic",
    "indeks": 43,
-   "hastighed": 58,
+   "hastighed": 59,
    "pris_ind": 10,
    "pris_ud": 50
   },
@@ -110,7 +110,7 @@
    "navn": "Claude Sonnet 5.5 (High, Default Fallback)",
    "udbyder": "Anthropic",
    "indeks": 41,
-   "hastighed": 98,
+   "hastighed": 100,
    "pris_ind": 2,
    "pris_ud": 10
   },
@@ -118,7 +118,7 @@
    "navn": "Muse Wonder (High)",
    "udbyder": "Meta",
    "indeks": 41,
-   "hastighed": 87,
+   "hastighed": 94,
    "pris_ind": 4,
    "pris_ud": 20
   },
@@ -142,7 +142,7 @@
    "navn": "Grok 4.7 (High)",
    "udbyder": "SpaceXAI",
    "indeks": 35,
-   "hastighed": 83,
+   "hastighed": 97,
    "pris_ind": 2,
    "pris_ud": 6
   },
@@ -150,7 +150,7 @@
    "navn": "Claude Sonnet 5.5 (Medium, Default Fallback)",
    "udbyder": "Anthropic",
    "indeks": 31,
-   "hastighed": 97,
+   "hastighed": 100,
    "pris_ind": 2,
    "pris_ud": 10
   },
@@ -158,7 +158,7 @@
    "navn": "ERNIE 5.5 Flash Preview",
    "udbyder": "Baidu",
    "indeks": 31,
-   "hastighed": 271,
+   "hastighed": 284,
    "pris_ind": 0.28,
    "pris_ud": 1.13
   },
@@ -166,7 +166,7 @@
    "navn": "Grok 4.7 (Low)",
    "udbyder": "SpaceXAI",
    "indeks": 31,
-   "hastighed": 73,
+   "hastighed": 75,
    "pris_ind": 2,
    "pris_ud": 6
   },
@@ -182,7 +182,7 @@
    "navn": "Claude Haiku 5.5 (High)",
    "udbyder": "Anthropic",
    "indeks": 30,
-   "hastighed": 162,
+   "hastighed": 172,
    "pris_ind": 0.1,
    "pris_ud": 0.5
   },
@@ -198,7 +198,7 @@
    "navn": "Step 5 Preview",
    "udbyder": "StepFun",
    "indeks": 29,
-   "hastighed": 132,
+   "hastighed": 136,
    "pris_ind": 1,
    "pris_ud": 2.7
   },
@@ -214,7 +214,7 @@
    "navn": "MiMo-V2.6-Flash",
    "udbyder": "Xiaomi",
    "indeks": 27,
-   "hastighed": 35,
+   "hastighed": 37,
    "pris_ind": 0.14,
    "pris_ud": 0.28
   },
@@ -222,7 +222,7 @@
    "navn": "Mistral Large 4 Preview",
    "udbyder": "Mistral",
    "indeks": 25,
-   "hastighed": 106,
+   "hastighed": 115,
    "pris_ind": 0.7,
    "pris_ud": 2.1
   },
@@ -230,7 +230,7 @@
    "navn": "Muse Spark Open (Xhigh)",
    "udbyder": "Meta",
    "indeks": 25,
-   "hastighed": 215,
+   "hastighed": 218,
    "pris_ind": 1.25,
    "pris_ud": 4.25
   },
@@ -246,7 +246,7 @@
    "navn": "GPT-6 Luna (Xhigh)",
    "udbyder": "OpenAI",
    "indeks": 23,
-   "hastighed": 163,
+   "hastighed": 167,
    "pris_ind": 0.1,
    "pris_ud": 0.5
   },
@@ -254,7 +254,7 @@
    "navn": "Mistral Large 4 (Medium)",
    "udbyder": "Mistral",
    "indeks": 23,
-   "hastighed": 124,
+   "hastighed": 128,
    "pris_ind": 0.7,
    "pris_ud": 2.1
   },
@@ -262,7 +262,7 @@
    "navn": "MiniMax-M3",
    "udbyder": "MiniMax",
    "indeks": 19,
-   "hastighed": 121,
+   "hastighed": 136,
    "pris_ind": 0.3,
    "pris_ud": 1.2
   },
@@ -270,7 +270,7 @@
    "navn": "GPT-6 Luna (Medium)",
    "udbyder": "OpenAI",
    "indeks": 18,
-   "hastighed": 153,
+   "hastighed": 164,
    "pris_ind": 0.1,
    "pris_ud": 0.5
   },
@@ -286,7 +286,7 @@
    "navn": "Solar Pro 4",
    "udbyder": "Upstage",
    "indeks": 14,
-   "hastighed": 109,
+   "hastighed": 152,
    "pris_ind": 0.3,
    "pris_ud": 1.2
   },
@@ -302,7 +302,7 @@
    "navn": "Gemini 3.5 Flash-Lite",
    "udbyder": "Google",
    "indeks": 12,
-   "hastighed": 443,
+   "hastighed": 447,
    "pris_ind": 0.3,
    "pris_ud": 2.5
   },
@@ -318,7 +318,7 @@
    "navn": "Qwen3.8 27B (Non-reasoning)",
    "udbyder": "Alibaba",
    "indeks": 10,
-   "hastighed": 66,
+   "hastighed": 68,
    "pris_ind": 0.5,
    "pris_ud": 3
   },
@@ -342,7 +342,7 @@
    "navn": "Nemotron 3.5 Lightning",
    "udbyder": "NVIDIA",
    "indeks": 6,
-   "hastighed": 314,
+   "hastighed": 312,
    "pris_ind": 0.06,
    "pris_ud": 0.2
   },
@@ -350,7 +350,7 @@
    "navn": "Command A+",
    "udbyder": "Cohere",
    "indeks": 6,
-   "hastighed": 209,
+   "hastighed": 201,
    "pris_ind": 0,
    "pris_ud": 0
   },
@@ -358,7 +358,7 @@
    "navn": "Mistral Small 4 (Reasoning)",
    "udbyder": "Mistral",
    "indeks": 4,
-   "hastighed": 166,
+   "hastighed": 168,
    "pris_ind": 0.15,
    "pris_ud": 0.6
   },
@@ -366,7 +366,7 @@
    "navn": "North Mini Code",
    "udbyder": "Cohere",
    "indeks": 3,
-   "hastighed": 316,
+   "hastighed": 320,
    "pris_ind": 0,
    "pris_ud": 0
   },
@@ -374,7 +374,7 @@
    "navn": "LFM3-VL-2B",
    "udbyder": "Liquid AI",
    "indeks": 2,
-   "hastighed": 425,
+   "hastighed": 424,
    "pris_ind": 0.1,
    "pris_ud": 0.5
   }
