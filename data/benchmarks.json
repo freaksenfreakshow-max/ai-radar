@@ -1,12 +1,12 @@
 {
- "opdateret": "2026-12-06T23:49:48.756213+00:00",
+ "opdateret": "2026-12-07T05:45:29.663171+00:00",
  "kilde": "Artificial Analysis",
  "modeller": [
   {
    "navn": "Claude Opus 5.5 (Max, Default Fallback)",
    "udbyder": "Anthropic",
    "indeks": 59,
-   "hastighed": 98,
+   "hastighed": 97,
    "pris_ind": 4,
    "pris_ud": 20
   },
@@ -22,7 +22,7 @@
    "navn": "GPT-6 Astra (Max)",
    "udbyder": "OpenAI",
    "indeks": 57,
-   "hastighed": 62,
+   "hastighed": 63,
    "pris_ind": 10,
    "pris_ud": 50
   },
@@ -54,7 +54,7 @@
    "navn": "Gemini 4 Neon (Medium)",
    "udbyder": "Google",
    "indeks": 55,
-   "hastighed": 119,
+   "hastighed": 118,
    "pris_ind": 3,
    "pris_ud": 15
   },
@@ -78,7 +78,7 @@
    "navn": "Claude Fable 5.1 (Max, Default Fallback)",
    "udbyder": "Anthropic",
    "indeks": 49,
-   "hastighed": 72,
+   "hastighed": 69,
    "pris_ind": 10,
    "pris_ud": 50
   },
@@ -94,7 +94,7 @@
    "navn": "Gemini 4 Neon (Low)",
    "udbyder": "Google",
    "indeks": 44,
-   "hastighed": 121,
+   "hastighed": 117,
    "pris_ind": 3,
    "pris_ud": 15
   },
@@ -118,7 +118,7 @@
    "navn": "Muse Wonder (High)",
    "udbyder": "Meta",
    "indeks": 41,
-   "hastighed": 89,
+   "hastighed": 85,
    "pris_ind": 4,
    "pris_ud": 20
   },
@@ -158,7 +158,7 @@
    "navn": "ERNIE 5.5 Flash Preview",
    "udbyder": "Baidu",
    "indeks": 31,
-   "hastighed": 248,
+   "hastighed": 243,
    "pris_ind": 0.28,
    "pris_ud": 1.13
   },
@@ -166,7 +166,7 @@
    "navn": "Grok 4.7 (Low)",
    "udbyder": "SpaceXAI",
    "indeks": 31,
-   "hastighed": 73,
+   "hastighed": 74,
    "pris_ind": 2,
    "pris_ud": 6
   },
@@ -190,7 +190,7 @@
    "navn": "MiMo-V2.6-Pro",
    "udbyder": "Xiaomi",
    "indeks": 30,
-   "hastighed": 62,
+   "hastighed": 57,
    "pris_ind": 0.43,
    "pris_ud": 0.87
   },
@@ -206,7 +206,7 @@
    "navn": "GLM-5.3-Flash (Max)",
    "udbyder": "Z AI",
    "indeks": 28,
-   "hastighed": 63,
+   "hastighed": 64,
    "pris_ind": 0.15,
    "pris_ud": 0.5
   },
@@ -214,7 +214,7 @@
    "navn": "MiMo-V2.6-Flash",
    "udbyder": "Xiaomi",
    "indeks": 27,
-   "hastighed": 38,
+   "hastighed": 39,
    "pris_ind": 0.14,
    "pris_ud": 0.28
   },
@@ -222,7 +222,7 @@
    "navn": "Mistral Large 4 Preview",
    "udbyder": "Mistral",
    "indeks": 25,
-   "hastighed": 128,
+   "hastighed": 132,
    "pris_ind": 0.7,
    "pris_ud": 2.1
   },
@@ -230,7 +230,7 @@
    "navn": "Muse Spark Open (Xhigh)",
    "udbyder": "Meta",
    "indeks": 25,
-   "hastighed": 213,
+   "hastighed": 208,
    "pris_ind": 1.25,
    "pris_ud": 4.25
   },
@@ -238,7 +238,7 @@
    "navn": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
    "udbyder": "Multiverse Computing",
    "indeks": 23,
-   "hastighed": 114,
+   "hastighed": 127,
    "pris_ind": 0.11,
    "pris_ud": 0.33
   },
@@ -246,7 +246,7 @@
    "navn": "GPT-6 Luna (Xhigh)",
    "udbyder": "OpenAI",
    "indeks": 23,
-   "hastighed": 182,
+   "hastighed": 177,
    "pris_ind": 0.1,
    "pris_ud": 0.5
   },
@@ -254,7 +254,7 @@
    "navn": "Mistral Large 4 (Medium)",
    "udbyder": "Mistral",
    "indeks": 23,
-   "hastighed": 134,
+   "hastighed": 129,
    "pris_ind": 0.7,
    "pris_ud": 2.1
   },
@@ -278,7 +278,7 @@
    "navn": "Apodex 1.1",
    "udbyder": "Apodex",
    "indeks": 14,
-   "hastighed": 168,
+   "hastighed": 174,
    "pris_ind": 0.3,
    "pris_ud": 3
   },
@@ -286,7 +286,7 @@
    "navn": "Solar Pro 4",
    "udbyder": "Upstage",
    "indeks": 14,
-   "hastighed": 155,
+   "hastighed": 156,
    "pris_ind": 0.3,
    "pris_ud": 1.2
   },
@@ -294,7 +294,7 @@
    "navn": "Inkling (Xhigh)",
    "udbyder": "Thinking Machines",
    "indeks": 13,
-   "hastighed": 142,
+   "hastighed": 140,
    "pris_ind": 1,
    "pris_ud": 4.05
   },
@@ -302,7 +302,7 @@
    "navn": "Gemini 3.5 Flash-Lite",
    "udbyder": "Google",
    "indeks": 12,
-   "hastighed": 443,
+   "hastighed": 403,
    "pris_ind": 0.3,
    "pris_ud": 2.5
   },
@@ -318,7 +318,7 @@
    "navn": "Qwen3.8 27B (Non-reasoning)",
    "udbyder": "Alibaba",
    "indeks": 10,
-   "hastighed": 72,
+   "hastighed": 74,
    "pris_ind": 0.5,
    "pris_ud": 3
   },
@@ -342,7 +342,7 @@
    "navn": "Nemotron 3.5 Lightning",
    "udbyder": "NVIDIA",
    "indeks": 6,
-   "hastighed": 316,
+   "hastighed": 314,
    "pris_ind": 0.06,
    "pris_ud": 0.2
   },
@@ -350,7 +350,7 @@
    "navn": "Command A+",
    "udbyder": "Cohere",
    "indeks": 6,
-   "hastighed": 183,
+   "hastighed": 176,
    "pris_ind": 0,
    "pris_ud": 0
   },
@@ -358,7 +358,7 @@
    "navn": "Mistral Small 4 (Reasoning)",
    "udbyder": "Mistral",
    "indeks": 4,
-   "hastighed": 168,
+   "hastighed": 170,
    "pris_ind": 0.15,
    "pris_ud": 0.6
   },
@@ -374,7 +374,7 @@
    "navn": "LFM3-VL-2B",
    "udbyder": "Liquid AI",
    "indeks": 2,
-   "hastighed": 423,
+   "hastighed": 425,
    "pris_ind": 0.1,
    "pris_ud": 0.5
   }
