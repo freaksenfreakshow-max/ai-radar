@@ -1,7 +1,375 @@
 {
-  "opdateret": "2026-12-14T11:58:29.735935+00:00",
-  "antal": 130,
+  "opdateret": "2026-12-15T09:44:34.305752+00:00",
+  "antal": 110,
   "artikler": [
+    {
+      "titel": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "resume": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "dato": "2026-12-15T08:24:23+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Dybde"
+    },
+    {
+      "titel": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "link": "https://arxiv.org/abs/2612.19048",
+      "resume": "Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "The Last Mile of Model Safety: Targeted Model Repair",
+      "link": "https://arxiv.org/abs/2612.19057",
+      "resume": "An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "link": "https://arxiv.org/abs/2612.19067",
+      "resume": "Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "link": "https://arxiv.org/abs/2612.19157",
+      "resume": "Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "link": "https://arxiv.org/abs/2612.19200",
+      "resume": "Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "link": "https://arxiv.org/abs/2612.19215",
+      "resume": "We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "link": "https://arxiv.org/abs/2612.19228",
+      "resume": "We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "link": "https://arxiv.org/abs/2612.19234",
+      "resume": "Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "link": "https://arxiv.org/abs/2612.19275",
+      "resume": "Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "link": "https://arxiv.org/abs/2612.19276",
+      "resume": "Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two communities remain poorly connected, leaving predictors slow to incorporate new experimental data and predictions struggling to reach…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "link": "https://arxiv.org/abs/2612.19277",
+      "resume": "As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack. We propose restorative swarming, in which a coordinated swarm…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "link": "https://arxiv.org/abs/2612.19294",
+      "resume": "Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate,…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+      "link": "https://arxiv.org/abs/2612.19310",
+      "resume": "An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently out of correctness as the definitions underneath it change. We treat both as reliability problems and address them in the agent's knowledge substrate, not its prompt. We present a metric-centered knowledge graph in which every…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Automating Auditing Games of Sandbagging",
+      "link": "https://arxiv.org/abs/2612.19345",
+      "resume": "LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+      "link": "https://arxiv.org/abs/2612.19368",
+      "resume": "Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization errors that accumulate across transformer blocks. We introduce ReCast, a block-wise preprocessing method that adapts weights to an existing quantizer while compensating for upstream quantization errors. Its core component,…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+      "link": "https://arxiv.org/abs/2612.19399",
+      "resume": "Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's practice philosophies, communication styles, and professional values. Through a survey (N=48) and interviews (N=6) with dietitians, we derived design…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+      "link": "https://arxiv.org/abs/2612.19407",
+      "resume": "Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream performance. We formalize two complementary diagnostics, motivated by separate unpublished pilot analyses. The residualization score removes the component of an embedding linearly predictable from a classical descriptor, then tests…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+      "link": "https://arxiv.org/abs/2612.19411",
+      "resume": "Reward curves over training updates hide the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token work the evolving policy generates. We measure this cost in 243 Qwen3 runs at 0.6B, 1.7B, and 4B parameters. We cross PPO, GRPO, and DAPO with synchronous, tail batching, and SortedRL style on-policy schedules, using three seeds…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "link": "https://arxiv.org/abs/2612.19412",
+      "resume": "In speculative decoding (SD), draft model accuracy has been a primary determinant of end-to-end autoregressive LLM generation performance. However, training a centralized, general-purpose drafter may not be feasible for inference providers due to service-level agreement constraints and data privacy concerns. Consequently, individual entities train and provide specialized drafters tailored to…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+      "link": "https://arxiv.org/abs/2612.19414",
+      "resume": "Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate, verification, and repair difficult to test. We introduce AJuG, a three-component blocks-world planning pipeline: Adda (multi-persona debate), Guru (solver-grounded verification), and Juggad (LLM-proposed, solver-verified constraint…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+      "link": "https://arxiv.org/abs/2612.19424",
+      "resume": "LLM agents in generate-check-revise loops accept or revise their outputs based on reports from imperfect automated verifiers, yet how those reports are shown to the agent is usually an ad hoc choice. We show that this choice changes an agent's accept/rewrite decisions and the final outcome of the loop when the evidence is identical. Holding first attempts and verifier scores fixed, we vary only…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+      "link": "https://arxiv.org/abs/2612.19432",
+      "resume": "Corruption in public procurement is mostly detected ex-post after a contract has been awarded. Yet the manipulation often takes place earlier, when eligibility requirements are tailored to the bribing firm. This may lead to single bidding, a widely used red flag for corruption risk. We test whether such manipulation can be detected ex-ante before firms apply. We use data on 4,718 Estonian open…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+      "link": "https://arxiv.org/abs/2612.19445",
+      "resume": "AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yield, or why the rest resist. We address this gap with a prospective audit in which two publicly available frontier coding agents, Claude Code with…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+      "link": "https://arxiv.org/abs/2612.19471",
+      "resume": "Roadside and edge GPUs can serve large language model (LLM) queries for vehicles and IoT devices, with a cloud GPU for overflow. A digital twin of the edge can decide which requests the edge admits. An admitted request holds the edge GPU for its whole decode, so when another job slows the GPU, rebuilding the twin repairs only later decisions. The requests already committed to the edge form what…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "A Workforce Agent for Labor Market Question and Answering",
+      "link": "https://arxiv.org/abs/2612.19497",
+      "resume": "The global labor market is in constant flux, driven by technological advancement, demographic change, and evolving skill dynamics. These shifts intensify the complexity of workforce analysis, as organizations seek to answer nuanced, multi-step questions concerning hiring bottlenecks, competitive signals, emerging skill needs, and organizational redesign. Yet today's analytics remain dominated by…",
+      "dato": "2026-12-15T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "dato": "2026-12-15T00:46:47+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "resume": "Perplexity's pivot to enterprise AI is working.",
+      "dato": "2026-12-14T20:41:52+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "resume": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "dato": "2026-12-14T20:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
+    },
+    {
+      "titel": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "resume": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "dato": "2026-12-14T19:38:11+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "resume": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "dato": "2026-12-14T19:32:28+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "resume": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "dato": "2026-12-14T14:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "resume": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
+      "dato": "2026-12-14T13:32:19-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Apple is delaying Siri Recap and Live Rewind",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "resume": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
+      "dato": "2026-12-14T13:16:12-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "The AI clone economy",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "resume": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "dato": "2026-12-14T18:07:49+00:00",
+      "kilde": "MIT Tech Review AI",
+      "kategori": "Dybde"
+    },
+    {
+      "titel": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "resume": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "dato": "2026-12-14T18:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
+    },
+    {
+      "titel": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "resume": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "dato": "2026-12-14T18:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
+    },
+    {
+      "titel": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "resume": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+      "dato": "2026-12-14T12:37:01-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "The free Gemini Agent begins rolling out in Gemini app today",
+      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "resume": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "dato": "2026-12-14T17:00:04+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "resume": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "dato": "2026-12-14T17:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Google’s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "resume": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "dato": "2026-12-14T17:00:00+00:00",
+      "kilde": "TechCrunch AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "resume": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+      "dato": "2026-12-14T12:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "resume": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+      "dato": "2026-12-14T10:27:04-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Stack Overflow’s boss insists it isn’t dying",
+      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "resume": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
+      "dato": "2026-12-14T10:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "resume": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "dato": "2026-12-14T12:00:59+00:00",
+      "kilde": "Ars Technica AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "resume": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "dato": "2026-12-14T12:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
+    },
     {
       "titel": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
@@ -11,212 +379,28 @@
       "kategori": "Dybde"
     },
     {
-      "titel": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "link": "https://arxiv.org/abs/2612.17398",
-      "resume": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
+      "titel": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "dato": "2026-12-14T00:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
     },
     {
-      "titel": "LLMs as Automated Trading Strategy Generators",
-      "link": "https://arxiv.org/abs/2612.17405",
-      "resume": "Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
+      "titel": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "resume": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "dato": "2026-12-14T00:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
     },
     {
-      "titel": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "link": "https://arxiv.org/abs/2612.17422",
-      "resume": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "link": "https://arxiv.org/abs/2612.17425",
-      "resume": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "link": "https://arxiv.org/abs/2612.17446",
-      "resume": "Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "link": "https://arxiv.org/abs/2612.17451",
-      "resume": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "link": "https://arxiv.org/abs/2612.17452",
-      "resume": "Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "link": "https://arxiv.org/abs/2612.17453",
-      "resume": "Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "When Should Agents Build Reusable Tools?",
-      "link": "https://arxiv.org/abs/2612.17463",
-      "resume": "Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "link": "https://arxiv.org/abs/2612.17495",
-      "resume": "Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
-      "link": "https://arxiv.org/abs/2612.17521",
-      "resume": "Oral argument is the one public moment at which appellate judges react to the parties before they decide. Research on the U.S. Supreme Court has shown that justices' questions and vocal pitch carry information about their votes, but that evidence comes from a single court, relies on hand-built measures, and has rarely been tested on cases a prediction model could not have seen. We study 8,581…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "The Agreement Trap in Human-AI Decision-Making",
-      "link": "https://arxiv.org/abs/2612.17588",
-      "resume": "In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates and makes the final selection. In these settings, the screener is often trained to reproduce expert decisions and evaluated based on how closely it agrees with the expert. The logic is that if the expert is known to…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
-      "link": "https://arxiv.org/abs/2612.17594",
-      "resume": "Every new style knitted on a computerized flat-knitting machine needs a program, and that program is written by a specialist who converts garment measurements into needle and course counts, chooses stitch structures and settings, and revises the program after each knitted sample. Research on machine knitting has produced compilers and design tools for shapes and patterns, but almost no public…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-      "link": "https://arxiv.org/abs/2612.17637",
-      "resume": "AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior. We present ToolVisor, which makes…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
-      "link": "https://arxiv.org/abs/2612.17669",
-      "resume": "Purpose: To demonstrate how out-of-distribution (OOD) detection can be used in clinical practice to identify patients who differ from those represented in the development of the ADFICE_IT fall prediction model and for whom the model may provide unreliable predictions, supporting safer clinical decision-making. Methods: The ADFICE_IT model was originally developed using data from…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
-      "link": "https://arxiv.org/abs/2612.17689",
-      "resume": "Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leaving the Protein Data Bank (PDB) with ~2,000 RNA structures compared to nearly 200,000 proteins. This severe data scarcity…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
-      "link": "https://arxiv.org/abs/2612.17732",
-      "resume": "Recent research in Procedural Content Generation via Reinforcement Learning (PCGRL) has increasingly adopted natural-language instructions as a flexible and scalable conditioning modality for controllable game content generation. A key step toward more generalizable PCGRL is to develop policies that reuse transferable design principles while adapting them to domain-specific conventions. However,…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-      "link": "https://arxiv.org/abs/2612.17741",
-      "resume": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
-      "link": "https://arxiv.org/abs/2612.17751",
-      "resume": "Scientific publications in materials science rely extensively on compound figures composed of diverse sub-figure panels to communicate experimental data. Automated classification of these individual panels into a structured, domain-specific taxonomy is a foundational prerequisite for downstream scholarly document understanding tasks, including structured data extraction, knowledge graph…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
-      "link": "https://arxiv.org/abs/2612.17756",
-      "resume": "Spectroscopic material identification combines measured signals, reference libraries and chemical interpretation. Evaluating these capabilities requires experimental data with explicit material identities and reference spaces. We introduce SpectraNet, a multimodal resource containing 241,194 experimental Raman, X-ray diffraction (XRD), infrared and mass spectra across 50,046 release-level…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "CALM: Construct Alignment in Language Models",
-      "link": "https://arxiv.org/abs/2612.17769",
-      "resume": "Evaluation of large language models (LLMs) and vision-language models (VLMs) relies on the assumption that evaluation measures the constructs they claim to assess. Yet, whether these measurements are construct-aligned remains largely un- explored, which may lead to incorrect assumption about model capability. We formalize construct alignment as the consistency between a target construct, model…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "IIT Patna at \"ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)\"",
-      "link": "https://arxiv.org/abs/2612.17797",
-      "resume": "Misogynistic memes convey harm through the interplay of image and text, and whether a meme is perceived as misogynistic depends on the cultural background of the viewer. The ICMI 2026 CC-MMD Grand Challenge evaluates this setting on Tamil, Malayalam, Chinese, and English memes annotated from Indian, Chinese, and Irish cultural perspectives. Task A evaluates single-culture prediction from one…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
-      "link": "https://arxiv.org/abs/2612.17799",
-      "resume": "LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
-      "link": "https://arxiv.org/abs/2612.17801",
-      "resume": "As AI systems progress from solving researcher-specified problems toward autonomous scientific inquiry, a fundamental challenge emerges: what should an AI scientist choose to work on? More autonomous systems must decide not only how to pursue problems, but which to pursue, what prior knowledge to build on, and how to allocate effort across established and underexplored directions. We study human…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
-      "link": "https://arxiv.org/abs/2612.17804",
-      "resume": "Enterprise LLM deployment is evolving from single-model chatbots to multi-component agent fleets, but the literature that could guide this transition is split into two camps that rarely talk to each other. Architecture papers propose idealized target-state blueprints; industry surveys report aggregate adoption percentages. Neither connects a specific architectural pattern to the organizational…",
-      "dato": "2026-12-14T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Young viewers are losing interest in AI-made content",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "resume": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 522 # Comments: 638",
-      "dato": "2026-12-14T01:37:28+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
+      "titel": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "dato": "2026-12-14T00:00:00+00:00",
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
     },
     {
       "titel": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -235,24 +419,8 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "AI is writing the equivalent of the public internet every 15 days",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "resume": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 418 # Comments: 268",
-      "dato": "2026-12-13T19:06:06+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "resume": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 100 # Comments: 66",
-      "dato": "2026-12-13T18:47:49+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "titel": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "resume": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "dato": "2026-12-13T16:00:00+00:00",
       "kilde": "TechCrunch AI",
@@ -267,23 +435,7 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "resume": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 630 # Comments: 205",
-      "dato": "2026-12-12T21:18:38+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-      "link": "https://100toolkit.com/blog/uvb-76/",
-      "resume": "Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 58 # Comments: 21",
-      "dato": "2026-12-12T21:12:56+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Google may have paused its work with data labeling startup Mercor",
+      "titel": "Google may have paused its work with data-labeling startup Mercor",
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "resume": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "dato": "2026-12-12T20:50:56+00:00",
@@ -331,22 +483,6 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "resume": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 776 # Comments: 217",
-      "dato": "2026-12-12T06:09:21+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "link": "https://eraofai.org/",
-      "resume": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 100 # Comments: 42",
-      "dato": "2026-12-12T01:34:36+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
       "titel": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "resume": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -355,35 +491,11 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "resume": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-      "dato": "2026-12-11T18:13:05-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "AI is about to bestow income inequality we've never seen before",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "resume": "Article URL: https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy Comments URL: https://news.ycombinator.com/item?id=50860283 Points: 70 # Comments: 41",
-      "dato": "2026-12-11T22:36:40+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
       "titel": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "resume": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "dato": "2026-12-11T20:57:05+00:00",
       "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "resume": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-      "dato": "2026-12-11T14:00:00-05:00",
-      "kilde": "The Verge AI",
       "kategori": "Nyheder"
     },
     {
@@ -427,92 +539,12 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Ask HN: Technical books for learning AI?",
-      "link": "https://news.ycombinator.com/item?id=50854831",
-      "resume": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 369 # Comments: 155",
-      "dato": "2026-12-11T15:57:15+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "The minimalist phones are starting to figure it out",
-      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "resume": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-      "dato": "2026-12-11T10:00:00-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Meta’s Muse Charm is a little too cute",
-      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "resume": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-      "dato": "2026-12-11T08:00:00-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "resume": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-      "dato": "2026-12-11T08:00:00-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "link": "https://www.anthropic.com/news/risk-report-updates",
-      "resume": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 127 # Comments: 111",
-      "dato": "2026-12-11T09:13:04+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "After outcry, Chamberlain decides it doesn’t own your data",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "resume": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
-      "dato": "2026-12-11T04:07:13-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "OpenFace – A permanent archive for open-source AI models",
-      "link": "https://openface.co/",
-      "resume": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 1002 # Comments: 183",
-      "dato": "2026-12-11T08:57:01+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
       "titel": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "resume": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
       "dato": "2026-12-11T07:41:20+00:00",
       "kilde": "TechCrunch AI",
       "kategori": "Nyheder"
-    },
-    {
-      "titel": "How to make real pixel art games with AI",
-      "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "resume": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 246 # Comments: 167",
-      "dato": "2026-12-11T06:19:26+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Is your son an open source AI hacker?",
-      "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "resume": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1162 # Comments: 203",
-      "dato": "2026-12-11T05:00:21+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "resume": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 982 # Comments: 507",
-      "dato": "2026-12-11T02:39:54+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
     },
     {
       "titel": "Nvidia’s stock gives back its Huang bump entirely",
@@ -523,44 +555,12 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Artex: AI autonomous penetration testing system",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "resume": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 214 # Comments: 80",
-      "dato": "2026-12-11T00:31:36+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
       "titel": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "resume": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "dato": "2026-12-11T00:00:00+00:00",
       "kilde": "OpenAI Blog",
       "kategori": "Labs"
-    },
-    {
-      "titel": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "resume": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-      "dato": "2026-12-10T16:59:56-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "resume": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "dato": "2026-12-10T21:20:03+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "resume": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "dato": "2026-12-10T21:14:59+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
     },
     {
       "titel": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
@@ -571,83 +571,11 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-      "link": "https://twitter.com/superalesha/status/2130956967006908910",
-      "resume": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 218 # Comments: 198",
-      "dato": "2026-12-10T18:59:11+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Gemini in Chrome can now automatically apply saved AI skills",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "resume": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "dato": "2026-12-10T18:49:39+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-      "link": "https://www.youtube.com/watch?v=claxN4oxDuY",
-      "resume": "Article URL: https://www.youtube.com/watch?v=claxN4oxDuY Comments URL: https://news.ycombinator.com/item?id=50841671 Points: 128 # Comments: 88",
-      "dato": "2026-12-10T18:03:56+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
       "titel": "Gemini Notebook upgrade promises 93% fewer hallucinations",
       "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
       "resume": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
       "dato": "2026-12-10T17:25:57+00:00",
       "kilde": "Ars Technica AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "What 490k people told Anthropic they want from AI",
-      "link": "https://institute.anthropic.com/your-thoughts-on-ai/",
-      "resume": "Article URL: https://institute.anthropic.com/your-thoughts-on-ai/ Comments URL: https://news.ycombinator.com/item?id=50840859 Points: 97 # Comments: 157",
-      "dato": "2026-12-10T17:04:23+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "link": "https://news.ycombinator.com/item?id=50840628",
-      "resume": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional…",
-      "dato": "2026-12-10T16:47:56+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "resume": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "dato": "2026-12-10T16:39:55+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "link": "https://news.ycombinator.com/item?id=50840177",
-      "resume": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombinator.com/item?id=50840177 Points: 156 # Comments: 149",
-      "dato": "2026-12-10T16:14:23+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "resume": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "dato": "2026-12-10T16:00:00+00:00",
-      "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "resume": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "dato": "2026-12-10T15:20:13+00:00",
-      "kilde": "TechCrunch AI",
       "kategori": "Nyheder"
     },
     {
@@ -899,14 +827,6 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "resume": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "dato": "2026-12-03T14:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
       "titel": "Rethinking governance for AI at scale",
       "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "resume": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
@@ -915,12 +835,12 @@
       "kategori": "Dybde"
     },
     {
-      "titel": "Building for two complementary modes of AI work",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "resume": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+      "titel": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "resume": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "dato": "2026-12-03T14:00:00+00:00",
-      "kilde": "MIT Tech Review AI",
-      "kategori": "Dybde"
+      "kilde": "OpenAI Blog",
+      "kategori": "Labs"
     },
     {
       "titel": "How we measure alignment",
@@ -939,68 +859,12 @@
       "kategori": "Labs"
     },
     {
-      "titel": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "resume": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "dato": "2026-12-02T20:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "resume": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "dato": "2026-12-02T20:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
       "titel": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
       "resume": "Google's voice models are finally getting the Gemini 4 treatment.",
       "dato": "2026-12-02T19:21:36+00:00",
       "kilde": "Ars Technica AI",
       "kategori": "Nyheder"
-    },
-    {
-      "titel": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "resume": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "dato": "2026-12-02T08:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "resume": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "dato": "2026-12-02T01:05:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "link": "https://openai.com/business/customer-stories/godaddy",
-      "resume": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "dato": "2026-12-02T00:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "resume": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "dato": "2026-12-02T00:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Momentic builds software tests that adapt as products change",
-      "link": "https://openai.com/business/customer-stories/momentic",
-      "resume": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "dato": "2026-12-02T00:00:00+00:00",
-      "kilde": "OpenAI Blog",
-      "kategori": "Labs"
     },
     {
       "titel": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -1011,34 +875,10 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Building the next cognitive network",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "resume": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently…",
-      "dato": "2026-12-01T15:00:00+00:00",
-      "kilde": "MIT Tech Review AI",
-      "kategori": "Dybde"
-    },
-    {
       "titel": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
       "resume": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
       "dato": "2026-11-30T22:19:21+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "China’s new export rules may block US access to robotics hardware",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "resume": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "dato": "2026-11-30T22:07:30+00:00",
-      "kilde": "Ars Technica AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "resume": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "dato": "2026-11-30T20:13:36+00:00",
       "kilde": "Ars Technica AI",
       "kategori": "Nyheder"
     }
