@@ -1,11 +1,11 @@
 {
-  "opdateret": "2026-12-19T03:32:40.821082+00:00",
-  "antal": 147,
+  "opdateret": "2026-12-19T11:22:17.205551+00:00",
+  "antal": 105,
   "artikler": [
     {
       "titel": "Expanding our safeguards on AI research",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "resume": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 78 # Comments: 52",
+      "resume": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 540 # Comments: 567",
       "dato": "2026-12-19T01:45:19+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -61,7 +61,7 @@
     {
       "titel": "I resigned from Google today. I ran the AI interpretability team for 3 years",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "resume": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 135 # Comments: 217",
+      "resume": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 150 # Comments: 233",
       "dato": "2026-12-18T20:30:37+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -69,7 +69,7 @@
     {
       "titel": "Major US retailers pull AI chatbot toys after troubling consumer tests",
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "resume": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 107 # Comments: 58",
+      "resume": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 115 # Comments: 62",
       "dato": "2026-12-18T18:16:57+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -93,7 +93,7 @@
     {
       "titel": "Ask HN: What is the point of LICENCE in the AI age?",
       "link": "https://news.ycombinator.com/item?id=50954030",
-      "resume": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 150 # Comments: 228",
+      "resume": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 176 # Comments: 240",
       "dato": "2026-12-18T16:59:32+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -133,15 +133,15 @@
     {
       "titel": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
       "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "resume": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 71 # Comments: 40",
+      "resume": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 71 # Comments: 41",
       "dato": "2026-12-18T09:50:47+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
     },
     {
-      "titel": "Lies, Damned Lies, and AI Benchmarks",
+      "titel": "Lies, damned lies, and AI benchmarks",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "resume": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 497 # Comments: 179",
+      "resume": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 527 # Comments: 188",
       "dato": "2026-12-18T08:44:07+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -161,206 +161,6 @@
       "dato": "2026-12-18T08:00:00+00:00",
       "kilde": "OpenAI Blog",
       "kategori": "Labs"
-    },
-    {
-      "titel": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "link": "https://arxiv.org/abs/2612.27260",
-      "resume": "Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Reliable Activation Steering under Sampling",
-      "link": "https://arxiv.org/abs/2612.27282",
-      "resume": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale.…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "link": "https://arxiv.org/abs/2612.27320",
-      "resume": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "link": "https://arxiv.org/abs/2612.27331",
-      "resume": "How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "link": "https://arxiv.org/abs/2612.27408",
-      "resume": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "link": "https://arxiv.org/abs/2612.27429",
-      "resume": "AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits.…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "link": "https://arxiv.org/abs/2612.27533",
-      "resume": "A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Markov decision processes with known dynamics and complete, pooled outcomes. Matching worst-case bounds separate the cost of precision from an…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "acumen: optimizing package-specific agentic skills",
-      "link": "https://arxiv.org/abs/2612.27552",
-      "resume": "General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative,…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "link": "https://arxiv.org/abs/2612.27557",
-      "resume": "Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
-      "link": "https://arxiv.org/abs/2612.27575",
-      "resume": "Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative signals on which automated fact-checking has historically relied. We argue that the field's claim-centric default is increasingly mis-calibrated for modern online environments. The context surrounding a claim and its retrieved evidence which…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Uncovering the Agentic Cost of Low-Rank Compression",
-      "link": "https://arxiv.org/abs/2612.27611",
-      "resume": "Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context understanding, and interactive…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
-      "link": "https://arxiv.org/abs/2612.27619",
-      "resume": "Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these workflows requires coding three components: the primal model mapping design variables to the objective and constraints, the…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
-      "link": "https://arxiv.org/abs/2612.27668",
-      "resume": "As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes a 13-stage, protocol-driven methodology that applies established systems-engineering, verification-and-validation and experimental controls to AI-built systems under continuous human authority, with…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
-      "link": "https://arxiv.org/abs/2612.27692",
-      "resume": "Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agents often lack explicit diagnostic mechanisms; instead, they rely on parametric memory or external resources that are weakly tied to the problem. This often results in…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Inference Scaling",
-      "link": "https://arxiv.org/abs/2612.27736",
-      "resume": "Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often arrives only after a full response finishes, whereas key decisions occur early in generation. Effective scaling must therefore pair compute allocation with efficient search and sampling: search directs…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
-      "link": "https://arxiv.org/abs/2612.27764",
-      "resume": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
-      "link": "https://arxiv.org/abs/2612.27786",
-      "resume": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can traverse is not necessarily one that occupants would accept. Patients may have to pass through a staff restroom to reach a consultation room, and stairwells can be too…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
-      "link": "https://arxiv.org/abs/2612.27839",
-      "resume": "Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improving the current decision. In this paper, we…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
-      "link": "https://arxiv.org/abs/2612.27871",
-      "resume": "Flow-matching vision-language-action (VLA) policies generate actions through a solver trajectory, repeatedly evaluating a conditional velocity field at its intermediate states. This raises a fundamental question for policy distillation: should a student imitate a sampled teacher action, or the field that generates it? Distilling the teacher's final action chunk yields conditional flow-matching…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
-      "link": "https://arxiv.org/abs/2612.27884",
-      "resume": "Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general agents, considers only the current step, and lacks implementation evidence from real pipelines. We…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
-      "link": "https://arxiv.org/abs/2612.27911",
-      "resume": "Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do not show whether a new material has been discovered. What AI can learn and prove depends on the evidence its data contain. We review 130 datasets and benchmarks, classify them by task type, workflow stage, and data type, and…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
-      "link": "https://arxiv.org/abs/2612.27944",
-      "resume": "Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following, object search, and locating a place shown in a photo. However, prior agentic harnesses often rely on fixed workflows or task-specific modules. We present ATHENA, a minimal task-agnostic harness that equips VLMs with only two…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-      "link": "https://arxiv.org/abs/2612.27947",
-      "resume": "Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
-      "link": "https://arxiv.org/abs/2612.27948",
-      "resume": "We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a framework synthesised after two preregistered studies (OSF 5grnt, bc5fd), not itself preregistered. Four rules, each from a logged agent mistake in one software project, yielded twelve tasks: per rule, the incident task and two held-out incidents sealed before rule-writing. The second…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Forging Obstacles into Reasoning via Guided Exploration",
-      "link": "https://arxiv.org/abs/2612.27975",
-      "resume": "Group Relative Policy Optimization (GRPO) loses its learning signal on all-incorrect groups be- cause every attempt receives the same reward. Yet 89.1% of the failed prefixes we audited contain enough mathematical progress to identify a concrete intermediate subproblem. Building on this finding, we propose FORGE (Forging Obstacles into Reasoning via Guided Exploration), a self-guided…",
-      "dato": "2026-12-18T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
     },
     {
       "titel": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -589,7 +389,7 @@
     {
       "titel": "If AI takes all the jobs, what will people do all day?",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "resume": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 172 # Comments: 484",
+      "resume": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 172 # Comments: 499",
       "dato": "2026-12-17T13:40:46+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -651,14 +451,6 @@
       "kategori": "Community"
     },
     {
-      "titel": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "resume": "",
-      "dato": "2026-12-16T20:03:38+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
       "titel": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "resume": "US tech firms found Russian recruiters using their AI and social media tools.",
@@ -709,18 +501,10 @@
     {
       "titel": "Allstate has been attacked almost continuously by AI tools",
       "link": "https://www.allstate.com/serviceupdate",
-      "resume": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 555 # Comments: 408",
+      "resume": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 556 # Comments: 408",
       "dato": "2026-12-16T16:22:03+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
-    },
-    {
-      "titel": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "resume": "",
-      "dato": "2026-12-16T16:00:35+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
     },
     {
       "titel": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
@@ -773,7 +557,7 @@
     {
       "titel": "AI attack tools are making margin calls on tech debt",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "resume": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 523 # Comments: 298",
+      "resume": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 524 # Comments: 298",
       "dato": "2026-12-16T03:26:39+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -805,7 +589,7 @@
     {
       "titel": "AI was cheap until we couldn't work without it",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "resume": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 462",
+      "resume": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 463",
       "dato": "2026-12-15T21:57:34+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -817,14 +601,6 @@
       "dato": "2026-12-15T18:49:20+00:00",
       "kilde": "Ars Technica AI",
       "kategori": "Nyheder"
-    },
-    {
-      "titel": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "resume": "",
-      "dato": "2026-12-15T18:01:30+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
     },
     {
       "titel": "Google announces Lyria 4 music AI with more \"creative control\"",
@@ -848,22 +624,6 @@
       "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "dato": "2026-12-15T18:00:00+00:00",
       "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "resume": "",
-      "dato": "2026-12-15T17:53:30+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "resume": "",
-      "dato": "2026-12-15T09:55:26+00:00",
-      "kilde": "Google DeepMind",
       "kategori": "Labs"
     },
     {
@@ -1003,14 +763,6 @@
       "kategori": "Dybde"
     },
     {
-      "titel": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "resume": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "dato": "2026-12-11T14:59:34+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
       "titel": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "resume": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
@@ -1035,27 +787,11 @@
       "kategori": "Nyheder"
     },
     {
-      "titel": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "resume": "",
-      "dato": "2026-12-10T17:06:40+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
       "titel": "Investing in San Francisco",
       "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "resume": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "dato": "2026-12-10T15:00:00+00:00",
       "kilde": "OpenAI Blog",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "resume": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "dato": "2026-12-10T13:59:25+00:00",
-      "kilde": "Google DeepMind",
       "kategori": "Labs"
     },
     {
@@ -1105,78 +841,6 @@
       "dato": "2026-12-08T19:22:29+00:00",
       "kilde": "Ars Technica AI",
       "kategori": "Nyheder"
-    },
-    {
-      "titel": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "resume": "",
-      "dato": "2026-12-08T14:20:38+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "resume": "",
-      "dato": "2026-12-08T14:20:38+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "resume": "",
-      "dato": "2026-12-01T17:01:46+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "resume": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "dato": "2026-12-01T16:58:29+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "resume": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "dato": "2026-11-24T13:07:53+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "resume": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "dato": "2026-11-23T16:59:40+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Introducing Gemini 4 Neon",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "resume": "",
-      "dato": "2026-11-18T21:35:43+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "resume": "",
-      "dato": "2026-11-18T21:35:43+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
-    },
-    {
-      "titel": "Genie 4 is now available",
-      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "resume": "",
-      "dato": "2026-11-18T18:13:42+00:00",
-      "kilde": "Google DeepMind",
-      "kategori": "Labs"
     }
   ]
 }
