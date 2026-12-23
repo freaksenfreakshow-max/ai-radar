@@ -1,7 +1,223 @@
 {
-  "opdateret": "2026-12-23T04:27:14.128167+00:00",
+  "opdateret": "2026-12-23T12:58:53.472409+00:00",
   "antal": 145,
   "artikler": [
+    {
+      "titel": "This $99 phone has a vibe-codable OS",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "resume": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+      "dato": "2026-12-23T05:39:56-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "resume": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything…",
+      "dato": "2026-12-23T08:57:45+00:00",
+      "kilde": "Hacker News: AI",
+      "kategori": "Community"
+    },
+    {
+      "titel": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "link": "https://arxiv.org/abs/2612.35591",
+      "resume": "The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "link": "https://arxiv.org/abs/2612.35695",
+      "resume": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "link": "https://arxiv.org/abs/2612.35709",
+      "resume": "Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "link": "https://arxiv.org/abs/2612.35713",
+      "resume": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash,…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "link": "https://arxiv.org/abs/2612.35728",
+      "resume": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "link": "https://arxiv.org/abs/2612.35735",
+      "resume": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+      "link": "https://arxiv.org/abs/2612.35740",
+      "resume": "Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses each heartbeat into a latent vector, an eight-qubit feature map embeds it, and the resulting fidelity kernel is used in a one-class support vector…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "link": "https://arxiv.org/abs/2612.35756",
+      "resume": "Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slower PCIe links. Sparse attention can decouple active BF16 KV residency and PCIe traffic from context length, yet existing…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+      "link": "https://arxiv.org/abs/2612.35766",
+      "resume": "Much of the knowledge of the Indonesian archipelago (Nusantara) is preserved in manuscripts written in regional scripts. Reading them requires not only recognizing the shapes of the characters but also knowing the language. Language models for several Indonesian regional languages already hold this knowledge, learned from Latin-script text corpora, yet to the best of our knowledge they have not…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "link": "https://arxiv.org/abs/2612.35807",
+      "resume": "How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated only indirectly through downstream task success. We construct counterfactual ground truth for real…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "FlipPy: Pythonic Probabilistic Programming",
+      "link": "https://arxiv.org/abs/2612.35808",
+      "resume": "Probabilistic programming languages provide a user-friendly interface for specifying complex probabilistic models and inference algorithms over those models. Within psychology and cognitive science, probabilistic programming languages have been used to formally characterize human concept learning, social reasoning, intuitive physics, and planning, among many other higher-level cognitive…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "link": "https://arxiv.org/abs/2612.35823",
+      "resume": "Brain graph learning provides a powerful framework for studying psychiatric disorders by modeling interactions among brain regions. However, existing approaches often treat brain regions as homogeneous nodes and overlook their distinct structural identities when selecting relational inductive biases. Although mixture-of-experts (MoE) learning enables adaptive modeling, existing routing strategies…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+      "link": "https://arxiv.org/abs/2612.35844",
+      "resume": "Programmatic policies offer an appealing representation for reinforcement learning because they can translate the general knowledge encoded in foundation models into functions that issue low-level actions in the environment. However, synthesizing effective programs through interaction with an environment is challenging, as the space of possible programs is vast and small syntactic changes can…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Arrow Flow Matching for Reaction Mechanisms",
+      "link": "https://arxiv.org/abs/2612.35855",
+      "resume": "Chemists explain a reaction by drawing arrows. Each arrow moves one pair of valence electrons, and an elementary step made of such arrows creates no atom and no electron. We propose a generative model of these arrows. Its state is an integer bond--electron matrix, and its dynamics is a Markov chain trained by discrete flow matching. The central design choice is the elementary event, the change…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+      "link": "https://arxiv.org/abs/2612.35870",
+      "resume": "Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Chain-of-Thought Controllability Evaluations are Underelicited",
+      "link": "https://arxiv.org/abs/2612.35873",
+      "resume": "Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unable to control their CoT to evade monitors. This capability, CoT controllability, is measured by testing whether models can follow constraints on the form of their reasoning (e.g., writing only in lowercase). We find that current evaluations are substantially underelicited. For…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching",
+      "link": "https://arxiv.org/abs/2612.35874",
+      "resume": "Probabilistic forecasting in hierarchical settings requires generating distributions over future trajectories that satisfy strict aggregation constraints while capturing complex uncertainty. We propose Hierarchical Conditional Flow Matching (HCFM), an end-to-end framework in which future trajectories are generated by integrating a continuous-time dynamical system that combines a learnable…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+      "link": "https://arxiv.org/abs/2612.35887",
+      "resume": "Large language models (LLMs) are increasingly used for recursive self-improvement, in which they generate and implement research ideas intended to advance their own capabilities. With finite compute, researchers must decide which ideas to pursue before their outcomes are known. This judgment reflects research taste developed through experience. Researchers increasingly rely on LLMs to make these…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context",
+      "link": "https://arxiv.org/abs/2612.35901",
+      "resume": "Multimodal lifelong navigation requires an agent to find successive targets in the same environment by reusing historical observations alongside the current observation. These observations provide spatial-semantic context that can guide search even when the target is not visible. However, retrieving observations through detected objects or room labels can overlook regional context or differences…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+      "link": "https://arxiv.org/abs/2612.35957",
+      "resume": "Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made at full power no longer hold. The out-of-the-box deployments under a power budget are a uniform cap on every GPU or fewer GPUs…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction",
+      "link": "https://arxiv.org/abs/2612.35964",
+      "resume": "Pretrained representations of people can support personalization by encoding stable individual characteristics. When an agent uses such a representation to act, its errors can affect the person it represents. We ask which decisions a pretrained human representation influences, whether those effects align with human behavior, and how mismatches affect interaction. In real-time verbal coaching for…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Skill Modulates Coaching Language in Embodied Motor Learning",
+      "link": "https://arxiv.org/abs/2612.35977",
+      "resume": "Effective coaching requires instruction to be tailored to each student's skill level. While prior work has shown the importance of adaptive feedback, there is little quantitative evidence showing how coaching language itself changes as a function of skill level - particularly in real-time embodied domains. To address this gap, we collected a naturalistic dataset of an expert coach providing…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Efficient Prover-Estimator Debate",
+      "link": "https://arxiv.org/abs/2612.35987",
+      "resume": "Prover--estimator debate replaces the search for a false step in a recursive argument with probabilistic forecasts that a prover can challenge. Existing soundness guarantees establish the existence of estimators through updates that require unavailable reference answers, with circuit-size bounds exponential in the branching width. We give an executable construction under separate semantic and…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "HILT: Hazard-Informed Localized Teaching for Safer Language Models",
+      "link": "https://arxiv.org/abs/2612.35995",
+      "resume": "Safety training for tool-using language models must correct hazardous decisions while retaining useful task behavior. Trajectory-level feedback identifies unsafe episodes but leaves unclear where corrective learning should begin and what evidence should guide it. We introduce HILT (Hazard-Informed Localized Teaching), a framework that couples the student's starting context with verifier evidence…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
+      "link": "https://arxiv.org/abs/2612.36028",
+      "resume": "On 8-connected grids, the k shortest paths often follow the same route and differ only in move order. Homotopy classes group paths that can be deformed into one another without crossing an obstacle, so each class represents one route. Jump Point Search (JPS) prunes move-order variants while preserving a shortest path. We show that, under strict no-corner-cutting, its pruning rules retain exactly…",
+      "dato": "2026-12-23T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
     {
       "titel": "Ask HN: AI Labs, are there adults in the room?",
       "link": "https://news.ycombinator.com/item?id=51017485",
@@ -29,7 +245,7 @@
     {
       "titel": "Making AI represent knowledge more accurately using less space",
       "link": "https://arxiv.org/abs/2612.32595",
-      "resume": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9",
+      "resume": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 65 # Comments: 14",
       "dato": "2026-12-22T21:20:14+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -45,7 +261,7 @@
     {
       "titel": "AI is worse for the climate than previously known",
       "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "resume": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 223 # Comments: 151",
+      "resume": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 237 # Comments: 159",
       "dato": "2026-12-22T21:02:33+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -69,7 +285,7 @@
     {
       "titel": "I do not consent to be governed by AI corporations",
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "resume": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 418 # Comments: 202",
+      "resume": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 456 # Comments: 227",
       "dato": "2026-12-22T19:28:08+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -101,7 +317,7 @@
     {
       "titel": "Mistral Discovery: Frontier AI in the hands of scientists",
       "link": "https://mistral.ai/news/mistral-discovery/",
-      "resume": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1377 # Comments: 273",
+      "resume": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1523 # Comments: 311",
       "dato": "2026-12-22T15:58:09+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -117,7 +333,7 @@
     {
       "titel": "US hospitals are pushing AI. Nurses say it makes everything worse",
       "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "resume": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 84 # Comments: 112",
+      "resume": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 88 # Comments: 113",
       "dato": "2026-12-22T15:33:22+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -133,7 +349,7 @@
     {
       "titel": "Please Stop Talking to Me with AI",
       "link": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-      "resume": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 76 # Comments: 32",
+      "resume": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 78 # Comments: 32",
       "dato": "2026-12-22T14:13:17+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -181,7 +397,7 @@
     {
       "titel": "Does software architecture still matter when AI writes all the code?",
       "link": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "resume": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 58 # Comments: 96",
+      "resume": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 58 # Comments: 100",
       "dato": "2026-12-22T10:00:52+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -197,210 +413,10 @@
     {
       "titel": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "link": "https://news.ycombinator.com/item?id=51004044",
-      "resume": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1264 # Comments: 563",
+      "resume": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1283 # Comments: 573",
       "dato": "2026-12-22T09:36:14+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
-    },
-    {
-      "titel": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "link": "https://arxiv.org/abs/2612.31364",
-      "resume": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "link": "https://arxiv.org/abs/2612.31382",
-      "resume": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "link": "https://arxiv.org/abs/2612.31455",
-      "resume": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "link": "https://arxiv.org/abs/2612.31466",
-      "resume": "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Directed open-endedness: a framework for inhabitable stories",
-      "link": "https://arxiv.org/abs/2612.31511",
-      "resume": "What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "link": "https://arxiv.org/abs/2612.31537",
-      "resume": "The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-      "link": "https://arxiv.org/abs/2612.31555",
-      "resume": "Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "link": "https://arxiv.org/abs/2612.31562",
-      "resume": "Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combine them into one platform. Pirates of America…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-      "link": "https://arxiv.org/abs/2612.31608",
-      "resume": "Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, making large-scale assessment difficult. We investigate large language models (LLMs) for this task through a selective-prediction framework, using a…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
-      "link": "https://arxiv.org/abs/2612.31618",
-      "resume": "DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailment cone lies inside its parent's cone and does not overlap its siblings' cones. Unlike methods that classify barcodes by matching them against a…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-      "link": "https://arxiv.org/abs/2612.31632",
-      "resume": "We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared internal foundation. Logged large-language-model (LLM) effort decompositions feed a paired six-year simulation of cost, rollout and…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
-      "link": "https://arxiv.org/abs/2612.31674",
-      "resume": "Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views, maintaining their geometric and temporal consistency remains challenging, as wrist-mounted…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
-      "link": "https://arxiv.org/abs/2612.31696",
-      "resume": "Membership inference attacks on language models detect whether a specific text was included in the training data. Fine-tuning on a domain complicates this task: an increase in a token's log-probability over the pre-trained model, which we call its gain, may reflect domain-level learning rather than memorization of the target sequence itself, inflating false positives in reference-based attacks.…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Interactions between tree search and task simplification in planning",
-      "link": "https://arxiv.org/abs/2612.31704",
-      "resume": "Humans can flexibly solve novel, complex problems by planning. This involves forming an internal model of a task, reasoning about possibilities in that model, and selecting effective actions. However, these cognitive operations are costly and humans have limited cognitive resources, necessitating the use of resource rational planning strategies. Here, we analyze the interaction of two broad…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-      "link": "https://arxiv.org/abs/2612.31742",
-      "resume": "We study how a language agent improves its own weights in new environments without supervision: no labelled tasks, given verifier, or stronger teacher. Previous recursive improvement methods have studied verifiable tasks, e.g., math and code, but do not transfer to agentic environments where a long episode ends with a sparse outcome. We propose Ripple, where one base model acts in three…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Reinforcement Learning for AI Agents with Frozen LLMs",
-      "link": "https://arxiv.org/abs/2612.31743",
-      "resume": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access,…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
-      "link": "https://arxiv.org/abs/2612.31769",
-      "resume": "Reasoning language models frequently overcommit to wrong answers and spend more reasoning tokens before errors than before correct responses. We evaluated a serving-time gate that monitors token IDs mid-stream and abstains once reasoning exceeds a fixed budget across two open-weight architectures (DeepSeek-V4.1-Flash-1214 on vLLM; Qwen4-35B-A3B on Basalt) and 1,100 unique items spanning factual…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Prompt Injection That Survives Recovery in LLM Agents",
-      "link": "https://arxiv.org/abs/2612.31782",
-      "resume": "Prompt injection is unlikely to be fully prevented, so agent deployments increasingly rely on detecting a compromise and then recovering from it, by clearing the conversation, asking the agent to repair its own actions, undoing logged tool calls, or restoring a snapshot. Existing evaluations of recovery assume an attacker who does not plan for cleanup. We study recovery-aware prompt injection, in…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
-      "link": "https://arxiv.org/abs/2612.31799",
-      "resume": "People often use personal address terms (PATs), such as \"bro\", \"dear\", and \"sweetheart\", in human-human conversations to signal closeness and hierarchy in relationships. When AI chatbots use these terms, they may similarly imply familiarity or closeness with users, making PATs an important signal of AI anthropomorphism and relationship building. Yet we know little about the human-LLM…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
-      "link": "https://arxiv.org/abs/2612.31800",
-      "resume": "A robotic agent that continually learns new tasks from pixel-based inputs must maintain the plasticity of deep neural networks that process high-dimensional observations. We show that existing methods based on regularizing neural network parameters to mitigate loss of plasticity remain insufficient in continual visual-control settings. We show that changing the optimizer from AdamW to Skewon…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage",
-      "link": "https://arxiv.org/abs/2612.31805",
-      "resume": "Real-world flow networks are only partially observed. Sensors are typically installed on only a subset of edges, leaving much of the network without direct measurements. As a result, the network state is only partially known, and anomalous events outside sensor coverage can easily go undetected. We introduce FlowGMAE, a physics-constrained graph learning framework for learning virtual sensors on…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement",
-      "link": "https://arxiv.org/abs/2612.31822",
-      "resume": "Self-improving AI systems increasingly learn from their own outputs through several feedback mechanisms at once, such as artifacts that later rounds reuse and tasks the learner selects for itself. These mechanisms are usually built and ablated one at a time, yet each may improve or deteriorate a protected objective, and all are coupled through the same learner. We show that whether such a system…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "What Language Models Forget When They Train on Themselves",
-      "link": "https://arxiv.org/abs/2612.31826",
-      "resume": "When language models are trained repeatedly on outputs generated by earlier models, responses with low probability can be lost through sampling. The resulting decline in diversity is one form of model collapse and can occur even when aggregate performance remains stable. We propose \\emph{distillation with residual verifier weights} to reduce this source of degradation when training is guided by a…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-      "link": "https://arxiv.org/abs/2612.31832",
-      "resume": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
-    },
-    {
-      "titel": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
-      "link": "https://arxiv.org/abs/2612.31834",
-      "resume": "Recursive Language Models (RLMs) form a structural framework for managing long-range dependencies through recursive summarization and retrieval, yet practical deployment is limited by the latency overhead of synchronous sub-calls and degraded reasoning quality at deep recursion depths, a phenomenon we term context rot. We present Optimized RLM, which addresses both problems through two…",
-      "dato": "2026-12-22T00:00:00-05:00",
-      "kilde": "arXiv cs.AI",
-      "kategori": "Forskning"
     },
     {
       "titel": "Opening an OpenAI Office in Canada",
@@ -421,7 +437,7 @@
     {
       "titel": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
       "link": "https://iacr.org/policy/ai_statement.html",
-      "resume": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 108 # Comments: 22",
+      "resume": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 108 # Comments: 23",
       "dato": "2026-12-21T22:56:11+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -635,17 +651,9 @@
       "kategori": "Labs"
     },
     {
-      "titel": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-      "dato": "2026-12-20T21:03:04-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
       "titel": "EY study finds AI value is lost where work hasn’t been redesigned",
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "resume": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 342 # Comments: 223",
+      "resume": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 343 # Comments: 224",
       "dato": "2026-12-21T01:58:31+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -661,7 +669,7 @@
     {
       "titel": "Anthropic to block Claude from being used to pretrain new AI models",
       "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "resume": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 134",
+      "resume": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 136",
       "dato": "2026-12-21T01:30:52+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -719,14 +727,6 @@
       "link": "https://news.ycombinator.com/item?id=50977135",
       "resume": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 184 # Comments: 427",
       "dato": "2026-12-20T14:12:38+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Can Archives Remain Open in the Age of AI?",
-      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "resume": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 72 # Comments: 31",
-      "dato": "2026-12-20T07:51:46+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
     },
