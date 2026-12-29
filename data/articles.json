@@ -1,7 +1,279 @@
 {
-  "opdateret": "2026-12-29T01:25:10.152277+00:00",
-  "antal": 119,
+  "opdateret": "2026-12-29T14:24:15.712966+00:00",
+  "antal": 144,
   "artikler": [
+    {
+      "titel": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "resume": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+      "dato": "2026-12-29T08:57:14-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "resume": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "dato": "2026-12-29T08:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "resume": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "dato": "2026-12-29T08:00:00-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "resume": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 307 # Comments: 176",
+      "dato": "2026-12-29T11:37:46+00:00",
+      "kilde": "Hacker News: AI",
+      "kategori": "Community"
+    },
+    {
+      "titel": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "resume": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "dato": "2026-12-29T06:11:29-05:00",
+      "kilde": "The Verge AI",
+      "kategori": "Nyheder"
+    },
+    {
+      "titel": "UK jobs being 'devoured' by AI",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "resume": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 57 # Comments: 87",
+      "dato": "2026-12-29T10:41:16+00:00",
+      "kilde": "Hacker News: AI",
+      "kategori": "Community"
+    },
+    {
+      "titel": "AI is making everything sound the same",
+      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "resume": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 141 # Comments: 77",
+      "dato": "2026-12-29T05:47:47+00:00",
+      "kilde": "Hacker News: AI",
+      "kategori": "Community"
+    },
+    {
+      "titel": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "link": "https://arxiv.org/abs/2612.41482",
+      "resume": "Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy,…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Penelope Chess: Two Paths to Victory",
+      "link": "https://arxiv.org/abs/2612.41516",
+      "resume": "Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own king and queen on adjacent squares, an outcome…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "link": "https://arxiv.org/abs/2612.41536",
+      "resume": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices and multiplier polynomials whose denominators divide 20000, and prove that equality…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "link": "https://arxiv.org/abs/2612.41541",
+      "resume": "In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to one's own needs remains challenging because practitioners must select, adapt, and substitute…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "link": "https://arxiv.org/abs/2612.41563",
+      "resume": "Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD)…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "A Tractable Circuit Zoo",
+      "link": "https://arxiv.org/abs/2612.41599",
+      "resume": "Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis, but results in the area remain scattered with no unified picture of the state of things. We…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "link": "https://arxiv.org/abs/2612.41603",
+      "resume": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech;…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "link": "https://arxiv.org/abs/2612.41617",
+      "resume": "Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, complex optimization problem into a sequence of simpler sub-problems. First, we propose a…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "link": "https://arxiv.org/abs/2612.41627",
+      "resume": "Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can be validly predicted. In evidence-adaptive phylogenetics, an inference route determines not only cost and accuracy, but also which evolutionary…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "link": "https://arxiv.org/abs/2612.41642",
+      "resume": "Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+      "link": "https://arxiv.org/abs/2612.41656",
+      "resume": "An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractable for most neural energies. This tutorial is for readers who know calculus and probability but have not studied these models.…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "link": "https://arxiv.org/abs/2612.41673",
+      "resume": "Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery and an Autonomous Self-Improving Agent. By decoupling quantitative verification from briefing,…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "AfterSWE: What Coding Agents Leave Behind",
+      "link": "https://arxiv.org/abs/2612.41689",
+      "resume": "A coding agent asked to make a list easier to search might add a filter, change the default sort order, or do both. While all three approaches could pass the tests, they may add options or change default behavior in ways the user never explicitly requested. We study this phenomenon with AfterSWE, a benchmark that measures how much a command-line interface changes when the user leaves the solution…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "link": "https://arxiv.org/abs/2612.41708",
+      "resume": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. In our data, about 41 percent of the errors on Turkish characters turn one valid word into…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Narrow Neurons Mediate Broad Misalignments",
+      "link": "https://arxiv.org/abs/2612.41736",
+      "resume": "General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existing neurons mediate this narrow-to-broad shift. Here, we show that a sparse population of native…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "link": "https://arxiv.org/abs/2612.41743",
+      "resume": "Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet aggregate tool-call accuracy obscures whether failures arise from schema violations or incorrect…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+      "link": "https://arxiv.org/abs/2612.41747",
+      "resume": "Automatic prompt optimizers decide each edit by asking a language model whether it will help. We study this loop in a regime it was not built for: a 55k-character system prompt that controls a text-to-image planner, where one evaluation renders hundreds of images, several metrics trade off against one another, and failures stem from how the prompt is organized rather than from any single…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "link": "https://arxiv.org/abs/2612.41775",
+      "resume": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+      "link": "https://arxiv.org/abs/2612.41797",
+      "resume": "Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit to a long route before observing real tool outputs. We present SOLAR-MA, a plan-centric…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+      "link": "https://arxiv.org/abs/2612.41831",
+      "resume": "Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and standard attention, led by irregular MoE gathers, batched small-matrix triangular solves, and short causal convolutions. Tensor compilers and tile…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+      "link": "https://arxiv.org/abs/2612.41847",
+      "resume": "Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
+      "link": "https://arxiv.org/abs/2612.41867",
+      "resume": "Life scientists need to turn scientific questions and data into reliable analyses, but assembling specialised tools and managing computational workflows remain substantial barriers. We introduce Clotho, a scalable and evolving agentic workbench for the life sciences. To improve scientific reliability and efficiency, we propose harness learning, which uses expert feedback to refine the agent's…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+      "link": "https://arxiv.org/abs/2612.41873",
+      "resume": "Autonomous agents face three structural barriers under monolithic serving: (i) generation-decision interference when fine-tuning a generalist backbone on structured decisions; (ii) chain-of-thought (CoT) tail latency and overthinking on perceptual or intuitive judgments; and (iii) ultra-long context scaling beyond dense attention capacity. We introduce APUS-Reflex4-10M, a decoupled dual-pathway…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Scaling Physical Intelligence through Verifiable Experience",
+      "link": "https://arxiv.org/abs/2612.41881",
+      "resume": "Deploying physical intelligence in the real world faces a practical dilemma. End-to-end policies demand massive demonstration data whenever tasks change, whereas running frontier models live in the control loop introduces latency and recurring API bills that are untenable for customers. We address both bottlenecks by front-loading frontier-model exploration into parallel simulation. By scaling…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Numerical Marginal Decoding for Video Temporal Grounding",
+      "link": "https://arxiv.org/abs/2612.41914",
+      "resume": "Multimodal large language models (MLLMs) generate timestamps for video temporal grounding as discrete token sequences and decode them greedily to maximize token-level likelihood. Yet temporal grounding necessitates continuous numerical timestamps, and token sequences that yield numerically close timestamps can differ entirely, so the maximum-likelihood sequence need not yield the best temporal…",
+      "dato": "2026-12-29T00:00:00-05:00",
+      "kilde": "arXiv cs.AI",
+      "kategori": "Forskning"
+    },
+    {
+      "titel": "Every \"rogue AI\" incident was prompted to go rogue",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "resume": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 399 # Comments: 202",
+      "dato": "2026-12-29T04:13:21+00:00",
+      "kilde": "Hacker News: AI",
+      "kategori": "Community"
+    },
+    {
+      "titel": "American companies must protect 'open-weight' AI from regulatory capture",
+      "link": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "resume": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 88 # Comments: 2",
+      "dato": "2026-12-28T23:38:45+00:00",
+      "kilde": "Hacker News: AI",
+      "kategori": "Community"
+    },
     {
       "titel": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -29,7 +301,7 @@
     {
       "titel": "Mistral AI discloses breach, asks users to rotate credentials",
       "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "resume": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 144 # Comments: 24",
+      "resume": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 166 # Comments: 27",
       "dato": "2026-12-28T18:06:20+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -53,7 +325,7 @@
     {
       "titel": "AI will go down as the worst invention by humankind",
       "link": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-      "resume": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 51 # Comments: 53",
+      "resume": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 55 # Comments: 58",
       "dato": "2026-12-28T13:25:04+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -77,7 +349,7 @@
     {
       "titel": "SomebodyGPT – Humans Replace AI",
       "link": "https://somebodygpt.com/",
-      "resume": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 376 # Comments: 177",
+      "resume": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 392 # Comments: 177",
       "dato": "2026-12-28T12:39:41+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -101,7 +373,7 @@
     {
       "titel": "AI in 2050: Three obsessions and a utopia",
       "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "resume": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 181 # Comments: 151",
+      "resume": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 186 # Comments: 155",
       "dato": "2026-12-28T00:19:36+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -133,7 +405,7 @@
     {
       "titel": "AI debt insurance cost surges to record level",
       "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "resume": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 236 # Comments: 164",
+      "resume": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 237 # Comments: 166",
       "dato": "2026-12-27T19:28:49+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -165,7 +437,7 @@
     {
       "titel": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "resume": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 433 # Comments: 340",
+      "resume": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 435 # Comments: 343",
       "dato": "2026-12-27T13:29:24+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -173,7 +445,7 @@
     {
       "titel": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "link": "https://www.nippon.com/en/articles/-/58275",
-      "resume": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 568 # Comments: 276",
+      "resume": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 571 # Comments: 279",
       "dato": "2026-12-27T09:16:39+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -181,7 +453,7 @@
     {
       "titel": "Intel GPU D270: Software Ready for Evolving AI Models",
       "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "resume": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 148 # Comments: 81",
+      "resume": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 150 # Comments: 82",
       "dato": "2026-12-27T04:46:00+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -189,7 +461,7 @@
     {
       "titel": "Ask HN: How Would AI Smell?",
       "link": "https://news.ycombinator.com/item?id=51069669",
-      "resume": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 79 # Comments: 90",
+      "resume": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 79 # Comments: 91",
       "dato": "2026-12-27T02:48:26+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -197,7 +469,7 @@
     {
       "titel": "US bill would require identity checks to download certain AI models",
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "resume": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 76",
+      "resume": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 137 # Comments: 76",
       "dato": "2026-12-26T23:38:35+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -213,7 +485,7 @@
     {
       "titel": "Biology won't fall to AI the way math did",
       "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "resume": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 124 # Comments: 208",
+      "resume": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 150 # Comments: 244",
       "dato": "2026-12-26T19:49:28+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
@@ -229,24 +501,8 @@
     {
       "titel": "Ask HN: How are you hoping to build a business in the AI era?",
       "link": "https://news.ycombinator.com/item?id=51063812",
-      "resume": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 232 # Comments: 383",
+      "resume": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 238 # Comments: 387",
       "dato": "2026-12-26T17:23:59+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "resume": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1201 # Comments: 476",
-      "dato": "2026-12-26T16:19:19+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-      "link": "https://news.ycombinator.com/item?id=51060903",
-      "resume": "And how critical is it in reality? Are we already used to the fact that AI can make things up? Or there is still hope that it will be fixed? Comments URL: https://news.ycombinator.com/item?id=51060903 Points: 63 # Comments: 114",
-      "dato": "2026-12-26T13:37:46+00:00",
       "kilde": "Hacker News: AI",
       "kategori": "Community"
     },
@@ -257,30 +513,6 @@
       "dato": "2026-12-25T23:25:29+00:00",
       "kilde": "TechCrunch AI",
       "kategori": "Nyheder"
-    },
-    {
-      "titel": "Building a Private AI Homelab",
-      "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-      "resume": "Article URL: https://www.warman.life/blog/2026-12-25-private-ai-homelab/ Comments URL: https://news.ycombinator.com/item?id=51053076 Points: 63 # Comments: 22",
-      "dato": "2026-12-25T19:46:29+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "resume": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 82 # Comments: 9",
-      "dato": "2026-12-25T17:35:19+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
-    },
-    {
-      "titel": "AI Is an Anti-Tool",
-      "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-      "resume": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 60 # Comments: 46",
-      "dato": "2026-12-25T16:21:01+00:00",
-      "kilde": "Hacker News: AI",
-      "kategori": "Community"
     },
     {
       "titel": "Jensen Huang and the dark side of the founder myth",
@@ -320,30 +552,6 @@
       "resume": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "dato": "2026-12-24T15:00:00+00:00",
       "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "resume": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-      "dato": "2026-12-24T08:08:03-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "resume": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-      "dato": "2026-12-24T07:00:00-05:00",
-      "kilde": "The Verge AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "resume": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-      "dato": "2026-12-24T05:50:37-05:00",
-      "kilde": "The Verge AI",
       "kategori": "Nyheder"
     },
     {
@@ -416,14 +624,6 @@
       "resume": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "dato": "2026-12-23T16:43:29+00:00",
       "kilde": "TechCrunch AI",
-      "kategori": "Nyheder"
-    },
-    {
-      "titel": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "resume": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-      "dato": "2026-12-23T11:07:21-05:00",
-      "kilde": "The Verge AI",
       "kategori": "Nyheder"
     },
     {
